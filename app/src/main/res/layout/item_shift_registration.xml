@@ -1,0 +1,135 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginHorizontal="8dp"
+    android:layout_marginVertical="4dp"
+    android:background="@drawable/bg_card"
+    android:orientation="vertical"
+    android:padding="12dp">
+
+    <!-- Tier 1: Staff Name / Date & Shift / Status Badge -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center_vertical"
+        android:orientation="horizontal">
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginEnd="8dp"
+            android:layout_weight="1"
+            android:orientation="vertical">
+
+            <TextView
+                android:id="@+id/tvRegStaffName"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:ellipsize="end"
+                android:maxLines="1"
+                android:text="Tên nhân viên"
+                android:textColor="@color/text_primary"
+                android:textSize="14sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/tvRegDateAndShift"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="2dp"
+                android:text="2025-02-21 • Ca 1 - Sáng (06:30 - 12:00)"
+                android:textColor="@color/accent_green"
+                android:textSize="12sp"
+                android:textStyle="bold" />
+        </LinearLayout>
+
+        <TextView
+            android:id="@+id/tvRegStatusBadge"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:background="@drawable/bg_badge"
+            android:ellipsize="end"
+            android:paddingHorizontal="10dp"
+            android:paddingVertical="4dp"
+            android:singleLine="true"
+            android:text="⏳ Chờ duyệt"
+            android:textColor="@color/status_pending_text"
+            android:textSize="11sp"
+            android:textStyle="bold" />
+    </LinearLayout>
+
+    <!-- Note -->
+    <TextView
+        android:id="@+id/tvRegNote"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="6dp"
+        android:text="Ghi chú: Rảnh cả buổi sáng"
+        android:textColor="@color/text_secondary"
+        android:textSize="12sp" />
+
+    <!-- Tier 2 Actions for Admin Approval (Visible only when pending & admin) -->
+    <LinearLayout
+        android:id="@+id/layoutAdminRegActions"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:orientation="horizontal"
+        android:visibility="gone">
+
+        <androidx.appcompat.widget.AppCompatButton
+            android:id="@+id/btnApproveReg"
+            android:layout_width="0dp"
+            android:layout_height="34dp"
+            android:layout_weight="1"
+            android:minWidth="0dp"
+            android:minHeight="0dp"
+            android:includeFontPadding="false"
+            android:background="@drawable/bg_btn_primary"
+            android:paddingHorizontal="8dp"
+            android:text="✔ Duyệt vào ca"
+            android:textColor="@color/bg_white"
+            android:textSize="12sp"
+            android:textStyle="bold"
+            app:backgroundTint="@null" />
+
+        <androidx.appcompat.widget.AppCompatButton
+            android:id="@+id/btnRejectReg"
+            android:layout_width="0dp"
+            android:layout_height="34dp"
+            android:layout_marginStart="6dp"
+            android:layout_weight="1"
+            android:minWidth="0dp"
+            android:minHeight="0dp"
+            android:includeFontPadding="false"
+            android:background="@drawable/bg_btn_outline"
+            android:paddingHorizontal="8dp"
+            android:text="✖ Từ chối"
+            android:textColor="@color/danger_red"
+            android:textSize="12sp"
+            android:textStyle="bold"
+            app:backgroundTint="@null" />
+    </LinearLayout>
+
+    <!-- Cancel button for Staff (Visible when pending & staff) -->
+    <androidx.appcompat.widget.AppCompatButton
+        android:id="@+id/btnCancelReg"
+        android:layout_width="wrap_content"
+        android:layout_height="32dp"
+        android:layout_gravity="end"
+        android:layout_marginTop="6dp"
+        android:minWidth="0dp"
+        android:minHeight="0dp"
+        android:includeFontPadding="false"
+        android:background="@drawable/bg_btn_outline"
+        android:paddingHorizontal="10dp"
+        android:text="Hủy đăng ký"
+        android:textColor="@color/danger_red"
+        android:textSize="11sp"
+        android:textStyle="bold"
+        android:visibility="gone"
+        app:backgroundTint="@null" />
+
+</LinearLayout>

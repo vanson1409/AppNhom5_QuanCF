@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Hai màu mặc định của hệ thống Android (giữ lại để không lỗi Theme) -->
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- ========================================================= -->
+    <!-- BẢNG MÀU MINIMALIST CHỦ ĐẠO CỦA NHÓM 5 (AppNhom5_QuanCF)  -->
+    <!-- ========================================================= -->
+    <color name="bg_white">#FFFFFF</color>
+    <color name="bg_gray">#F9F9F9</color>
+
+    <color name="text_primary">#212121</color>
+    <color name="text_secondary">#757575</color>
+
+    <color name="accent_green">#1B5E20</color>
+    <color name="accent_green_dark">#144718</color>
+    <color name="accent_green_light">#E8F5E9</color>
+
+    <color name="border_gray">#E0E0E0</color>
+
+    <!-- ========================================================= -->
+    <!-- ========================================================= -->
+    <color name="danger_red">#C62828</color>
+    <color name="danger_bg">#FFEBEE</color>
+
+    <color name="status_pending_text">#E65100</color>
+    <color name="status_pending_bg">#FFF8E1</color>
+
+    <color name="status_making_text">#1565C0</color>
+    <color name="status_making_bg">#E3F2FD</color>
+</resources>
